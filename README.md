@@ -21,5 +21,4 @@ docker build -t titanic-api .
 # build without cache (fresh build)
 docker build --no-chche -t ttanic-api
 
-# view all images
-docker images
+
